@@ -3,8 +3,8 @@
 PawKemoViewer (v0.3.1) の開発者向けドキュメント。
 
 - 対象読者: 開発参加者・ビルド担当者・コントリビューター
-- ユーザー向け情報は [README](https://github.com/nsmr0604/pawchive#readme) を参照
-- 関連: [Build](Build) (ビルド・CI)、[API](API) (API 仕様)、[LICENSES](https://github.com/nsmr0604/pawchive/blob/main/docs/LICENSES.md) (帰属)
+- ユーザー向け情報は [README.md](https://github.com/nsmr0604/pawchive#readme) を参照
+- 関連: [Build](Build) (ビルド・CI)、[API](API) (API 仕様)、[LICENSES.md](https://github.com/nsmr0604/pawchive/blob/main/docs/LICENSES.md) (帰属)
 
 ## アーキテクチャ
 
@@ -144,5 +144,3 @@ Referer は投稿の正規 URL (canonical) を優先して付与する。
 - Rust: https://www.rust-lang.org
 - React: https://react.dev / Vite: https://vitejs.dev
 - pawchive API 仕様: [API](API) および Swagger UI (https://pawchive.pw/api/schema)
-
-
