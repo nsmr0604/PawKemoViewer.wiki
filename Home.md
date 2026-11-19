@@ -11,3 +11,4 @@
 ## 技術構成
 
 React + Tauri 2 + Rust (reqwest) の構成です。Windows / Linux / macOS / Android に対応しています。
+Cloudflare を経由した中継は使いません (正式構成は pawchive への直接アクセスのみ)。
