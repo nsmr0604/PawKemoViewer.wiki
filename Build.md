@@ -21,6 +21,15 @@ PawKemoViewer (v0.5.1) のビルド・パッケージング・CI 構成。
 各ワークフローはビルド完了後に担当プラットフォームの成果物を公開する。
 同名のファイルは置き換え、デバッグ版の古いファイルはアップロードが成功してから担当分だけ削除する。
 
+起動・言語ファイルの検証も同じビルド画面から実行する。
+
+- Build Tauri の `windows_smoke=true` と macOS Build の `installed_smoke=true` は、その実行で作ったインストーラーから起動し、公開投稿 API の応答を確認する。
+- Build Tauri の `linux_smoke=true` は、その実行で作った DEB をインストールし、WebView の起動と公開投稿 API の応答を確認する。
+- Android Build と iOS Build の `locale_test=true` は、アプリ ID `com.nsmr0604.pawkemoviewer.localetest` で言語ファイル検証用パッケージを作る。通常版と並べてインストールできる。
+- どちらの検証モードも手動のデバッグビルド専用で、成果物は Actions に保存する。
+
+紹介サイトの公開と Wiki の同期には、それぞれ `pages.yml` と `wiki.yml` を使う。
+
 ## 成果物
 
 | プラットフォーム | ファイル例 |
@@ -88,7 +97,7 @@ npm run icons:generate                         # pc.png / dark.png から src-ta
   は削除した (Tauri のネイティブアプリアイコンには不要。`index.html` 自体は
   WebView のエントリなので全プラットフォームで残す)
 - 切替は `tauri-plugin-app-icon` (Rust) + `app-icon:default` capability を使用。
-  フロントは `src/appIcon.ts` の `syncAppIcon()` をテーマ変更時に呼び、
+  フロントは `src/app-icon.ts` の `syncAppIcon()` をテーマ変更時に呼び、
   light テーマでは `light` を選択、dark テーマでは `set_icon(null)` で
   既定の dark アイコンへ戻す (desktop / web は未対応のため無視)
 - 設定: `src-tauri/app-icons.json`。生成スクリプトは
