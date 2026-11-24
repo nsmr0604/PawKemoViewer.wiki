@@ -3,9 +3,9 @@
 PawKemoViewer 0.5.5 の開発ガイドです。
 
 - 対象読者: 開発参加者・ビルド担当者・コントリビューター
-- ユーザー向け情報は [README](https://github.com/nsmr0604/pawchive#readme) を参照
-- 関連: [Status](Status) (現状と残課題)、[Build](Build) (ビルド・CI)、
-  [API](API) (API 仕様)、[設計資料](https://github.com/nsmr0604/pawchive/blob/main/docs/architecture/README.md)、[LICENSES](https://github.com/nsmr0604/pawchive/blob/main/docs/LICENSES.md)
+- ユーザー向け情報は [README](https://github.com/nsmr0604/PawKemoViewer#readme) を参照
+- 関連: [STATUS](Status) (現状と残課題)、[BUILD](Build) (ビルド・CI)、
+  [API](API) (API 仕様)、[設計資料](https://github.com/nsmr0604/PawKemoViewer/blob/main/docs/architecture/README.md)、[LICENSES](https://github.com/nsmr0604/PawKemoViewer/blob/main/docs/LICENSES.md)
 
 ## アーキテクチャ
 
@@ -139,7 +139,7 @@ WebView から Referer を設定できないため、リファラーチェック
   許可するのは fanbox.cc / patreon.com のみ
 - 安全策: SSRF (内部アドレス・名前解決 IP)、リダイレクト検査、connect 10 秒 / 全体 180 秒、
   本文 64 MiB / HTML 8 MiB、4 ワーカー
-- 詳細は [API 仕様](API.md#pkv-プロトコル) を参照
+- 詳細は [API 仕様](API#pkv-プロトコル) を参照
 
 ### 外部ページのネイティブビュー (Android / iOS)
 
@@ -188,7 +188,7 @@ reCAPTCHA を含む外部ページは pkv では動作しない (実オリジン
 
 - 同梱は日本語 (既定) と英語。`src/locales/ja.json` をキーと差し込み変数の基準にする
 - 外部の言語ファイル (JSON) を追加・上書きできる。キーが無い場合は日本語で表示する
-- 詳細は [Wiki の Languages](https://github.com/nsmr0604/pawchive/wiki/Languages) と [API](API) を参照
+- 詳細は [Wiki の Languages](https://github.com/nsmr0604/pawchive/wiki/Languages) と [API 仕様](API) を参照
 
 ## テスト
 
@@ -203,14 +203,14 @@ cargo test --lib   # 環境によっては CARGO_PROFILE_TEST_DEBUG=0
 - ドメイン: 投稿識別子、元記事 Referer、言語ファイルの検証
 - アプリケーション: ユースケース、ストレージ / ネットワークの契約
 - プラットフォーム: 契約とアダプターの選択
-- インストーラーからの起動確認や言語検証パッケージは [Build](Build) を参照
+- インストーラーからの起動確認や言語検証パッケージは [ビルドガイド](Build) を参照
 
 ## コーディング規約
 
 - TypeScript は `strict`。`any` は禁止 (`unknown` を使う)
 - `unknown` / `any` を JSX の子にしない (boolean 化してから)
 - IndexedDB への直書き禁止 (`db.ts` / `icons.ts` のヘルパー経由)
-- コミットメッセージは端的に (規約は `[AGENTS.md](https://github.com/nsmr0604/pawchive/blob/main/AGENTS.md)` 参照)
+- コミットメッセージは端的に (規約は `[AGENTS.md](https://github.com/nsmr0604/PawKemoViewer/blob/main/AGENTS.md)` 参照)
 
 ## トラブルシューティング
 
@@ -229,4 +229,4 @@ cargo test --lib   # 環境によっては CARGO_PROFILE_TEST_DEBUG=0
 - Tauri 2: https://tauri.app
 - Rust: https://www.rust-lang.org
 - React: https://react.dev / Vite: https://vitejs.dev
-- pawchive API: [API](API) と Swagger UI (https://pawchive.pw/api/schema)
+- pawchive API: [API.md](API) と Swagger UI (https://pawchive.pw/api/schema)

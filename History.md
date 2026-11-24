@@ -1,7 +1,7 @@
 # 変更履歴
 
-リリースごとの主な変更点です。詳細な設計・検証の記録は [Status](Status) と
-[設計資料](https://github.com/nsmr0604/pawchive/blob/main/docs/architecture/README.md) にあります。
+リリースごとの主な変更点です。詳細な設計・検証の記録は [開発状況](Status) と
+[設計資料](https://github.com/nsmr0604/PawKemoViewer/blob/main/docs/architecture/README.md) にあります。
 
 | バージョン | 主な変更 |
 |---|---|

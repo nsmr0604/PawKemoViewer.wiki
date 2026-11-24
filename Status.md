@@ -2,8 +2,8 @@
 
 最終更新: 2026-11-24 / 対象バージョン: **0.5.5**
 
-この文書は現在の状態だけをまとめたものです。リリースごとの変更は [History](History)、
-アーキテクチャの詳細は [Development](Development) と [設計資料](https://github.com/nsmr0604/pawchive/blob/main/docs/architecture/README.md) を参照してください。
+この文書は現在の状態だけをまとめたものです。リリースごとの変更は [変更履歴](History)、
+アーキテクチャの詳細は [開発ガイド](Development) と [設計資料](https://github.com/nsmr0604/PawKemoViewer/blob/main/docs/architecture/README.md) を参照してください。
 
 ## 1. 現在のリリース状態
 
@@ -59,7 +59,7 @@
 - `npm run build` (境界チェック + 型検査 + Vite) と `cargo check` (通常 / `debug-diag`) が通過
 - 0.5.5 のリリースビルド 4 系統が success。9 アセットを確認
 - Android 実機で、設定・投稿一覧・投稿詳細・外部ページ (sakura.ne.jp) の表示と戻る操作を確認
-- 詳細な検証記録は [安定化の検証記録](https://github.com/nsmr0604/pawchive/blob/main/docs/architecture/stabilization.md) と各設計資料にある
+- 詳細な検証記録は [安定化の検証記録](https://github.com/nsmr0604/PawKemoViewer/blob/main/docs/architecture/stabilization.md) と各設計資料にある
 
 ## 6. 既知の制約・未解決事項
 
@@ -107,7 +107,7 @@
 
 ## 9. 関連資料
 
-- [History](History)
-- [Development](Development) / [Build](Build) / [API](API)
-- [設計資料の目次](https://github.com/nsmr0604/pawchive/blob/main/docs/architecture/README.md)
-- 作業・引き継ぎのルール: [作業・引き継ぎ手順](https://github.com/nsmr0604/pawchive/blob/main/docs/architecture/AGENT_WORKFLOW.md)、`[AGENTS.md](https://github.com/nsmr0604/pawchive/blob/main/AGENTS.md)`
+- [変更履歴](History)
+- [開発ガイド](Development) / [ビルドガイド](Build) / [API 仕様](API)
+- [設計資料の目次](https://github.com/nsmr0604/PawKemoViewer/blob/main/docs/architecture/README.md)
+- 作業・引き継ぎのルール: [作業・引き継ぎ手順](https://github.com/nsmr0604/PawKemoViewer/blob/main/docs/architecture/AGENT_WORKFLOW.md)、`[AGENTS.md](https://github.com/nsmr0604/PawKemoViewer/blob/main/AGENTS.md)`
